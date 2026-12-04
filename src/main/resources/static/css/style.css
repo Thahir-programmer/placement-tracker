@@ -314,3 +314,14 @@ dialog::backdrop {
 	justify-content: flex-end;
 	gap: 8px;
 }
+.topbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.soe-logo {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
