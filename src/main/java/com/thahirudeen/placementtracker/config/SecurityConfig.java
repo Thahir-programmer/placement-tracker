@@ -56,7 +56,9 @@ public class SecurityConfig {
 						// /error must be open, or real errors get hidden behind a login failure
 						.requestMatchers("/api/auth/**", "/error").permitAll()
 						// Only the page files are public; the data they show still needs a token
-						.requestMatchers("/", "/index.html", "/dashboard.html", "/css/**", "/js/**").permitAll()
+						.requestMatchers("/", "/index.html", "/dashboard.html", "/css/**", "/js/**",
+    "/images/**",
+    "/soe-logo.png").permitAll()
 						.anyRequest().authenticated())
 				.oauth2ResourceServer(oauth2 -> oauth2.jwt(Customizer.withDefaults()));
 		return http.build();
